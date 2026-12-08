@@ -1,0 +1,9 @@
+[![make.fun · u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e](https://make.fun/badge/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e.svg)](https://make.fun/bounty/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e?utm_source=github&utm_medium=readme&utm_campaign=u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e)
+[![rank](https://make.fun/badge/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e/qingwaUU/oneliner-christmas-btc-call/rank.svg)](https://make.fun/bounty/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e)
+[![reward](https://make.fun/badge/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e/qingwaUU/oneliner-christmas-btc-call/reward.svg)](https://make.fun/bounty/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e?utm_source=github&utm_medium=readme&utm_campaign=u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e)
+
+# Christmas Day Bitcoin Call: The Best-Reasoned BTC Forecast
+
+Entry for the make.fun bounty [Christmas Day Bitcoin Call: The Best-Reasoned BTC Forecast](https://make.fun/bounty/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e): $49,500 on Christmas Day (range $46,000–$52,000, confidence 55%) — BTC holds $46,668 after Friday's $40,833 flush wiped out $4.4 billion of leveraged longs, funding rates reset, and dip buyers defend $44,000; steady ETF flows, tight post-halving supply and thin holiday liquidity point to a slow grind higher into December 25.
+
+`main.ts` writes this call to `/output/entry.txt` (set `MAKEFUN_OUTPUT_DIR` to override the output directory locally). Entry length is kept within the 800-character gate.
